@@ -1,0 +1,9 @@
+Part,Purpose,Qty,Unit Price (USD),Total (USD),Vendor,Link
+Addressable RGB SMD LEDs,Status and layer indicator lighting,5,0.10,0.50,Ktron,https://www.ktron.in/product/ws2812b-mini-smd-3535-4-pin/
+Mechanical Switch Red Silent Linear (MX),"Mode switching, octave shift, and transport controls",3,0.22,0.66,Sharvi Electronics,https://sharvielectronics.com/product/mechanical-switch-red-silent-linear-red/
+Waveshare ESP32-S3-Zero,"Main MCU, native USB-MIDI, and 7 capacitive touch pad inputs",1,5.96,5.96,Sharvi Electronics,https://sharvielectronics.com/product/esp32-s3-mini-development-board-based-on-esp32-s3fh4r2-dual-core-processor-240mhz-running-frequency-2-4ghz-wi-fi-bluetooth-5-waveshare/
+EC11 Rotary Encoder (20mm Shaft Push Switch),Parameter scrolling and push-button selection,1,0.53,0.53,FlyRobo,https://www.flyrobo.in/ec11-rotary-encoder-with-switch-digital-potentiometer-20mm
+Bourns PTA1543-2010CIB103 Slide Potentiometer (10k 15mm),Dual analog faders for MIDI CC volume and modulation,2,1.84,3.68,DigiKey,https://www.digikey.com/en/products/detail/bourns-inc/PTA1543-2010CIB103/3781161
+Custom Hexagonal PCB,2-layer midi-pad PCB with 7 capacitive hex touch pads,1,27.33,27.33,Zbotic,
+Tax & Shipping,For the whole order,,,0.00,,
+TOTAL,,,,38.66,,

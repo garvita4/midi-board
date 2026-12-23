@@ -2366,25 +2366,7 @@
 		(at 119.38 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3516a439-74b0-49dd-bb94-8c6df8275459")
-	)
-	(junction
-		(at 110.49 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d2623db-a893-42ac-947e-6fefedac4fd1")
-	)
-	(junction
-		(at 106.68 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "430b440e-5794-44dd-94a7-b6b8681cbed2")
-	)
-	(junction
-		(at 76.2 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "462d9d7d-0fde-4a9b-9a4d-f0b5ecf43e1b")
+		(uuid "1dd49d8c-5e3b-4614-ab81-d3f84e19b89b")
 	)
 	(junction
 		(at 187.96 121.92)
@@ -2417,10 +2399,22 @@
 		(uuid "915fcc4c-7879-484f-b371-5d3705cdbf39")
 	)
 	(junction
+		(at 115.57 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6facb05-0acb-4ee8-a241-50077e8f90ee")
+	)
+	(junction
 		(at 82.55 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd985943-dbf6-4915-9d3b-aebf742bf5f3")
+	)
+	(junction
+		(at 76.2 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de08ae6f-655c-40d3-9f60-000d327dfe80")
 	)
 	(junction
 		(at 220.98 139.7)
@@ -2429,22 +2423,10 @@
 		(uuid "e0c76dee-c999-4934-931c-b1ee4d5e5250")
 	)
 	(junction
-		(at 76.2 134.62)
+		(at 110.49 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e82af448-bfeb-4a3e-83bb-280e2a2d86f2")
-	)
-	(junction
-		(at 106.68 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e97f2d37-4810-417e-9200-c7aa19f478ad")
-	)
-	(junction
-		(at 115.57 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed134bef-e2b6-41b7-9a32-862227aba33a")
+		(uuid "eafaf21b-4f78-46c9-885a-55d03fd985e2")
 	)
 	(no_connect
 		(at 91.44 134.62)
@@ -2470,26 +2452,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 78.74) (xy 106.68 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04f132f1-d5db-43d0-9897-38eadec0638e")
-	)
-	(wire
-		(pts
-			(xy 106.68 78.74) (xy 113.03 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d13ce99-93ea-4157-a3d8-f36029390a48")
-	)
-	(wire
-		(pts
 			(xy 149.86 80.01) (xy 158.75 80.01)
 		)
 		(stroke
@@ -2507,6 +2469,16 @@
 			(type default)
 		)
 		(uuid "12dba138-78a7-4140-befc-5367441159a1")
+	)
+	(wire
+		(pts
+			(xy 66.04 132.08) (xy 66.04 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13723ece-30d7-424e-9b92-868fa0a146d7")
 	)
 	(wire
 		(pts
@@ -2537,16 +2509,6 @@
 			(type default)
 		)
 		(uuid "34a2355b-5870-49ab-858c-d768f6c03fe5")
-	)
-	(wire
-		(pts
-			(xy 119.38 77.47) (xy 116.84 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3757404b-b6ca-4742-931e-7b669888013c")
 	)
 	(wire
 		(pts
@@ -2587,6 +2549,16 @@
 			(type default)
 		)
 		(uuid "4a41031e-3f2d-4227-9719-804d6185fab9")
+	)
+	(wire
+		(pts
+			(xy 76.2 132.08) (xy 66.04 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58ae3c17-9bc7-4b75-971c-2c56c56b9a44")
 	)
 	(wire
 		(pts
@@ -2680,26 +2652,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 74.93) (xy 106.68 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7169f007-b0ea-4fa9-a7d8-73d1653ad78b")
-	)
-	(wire
-		(pts
-			(xy 106.68 74.93) (xy 106.68 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72d98a1b-b4d1-4329-8d54-91fa32811884")
-	)
-	(wire
-		(pts
 			(xy 54.61 76.2) (xy 58.42 76.2)
 		)
 		(stroke
@@ -2757,16 +2709,6 @@
 			(type default)
 		)
 		(uuid "8a1d31ae-fd43-4386-9d70-fb2a9d6f41b8")
-	)
-	(wire
-		(pts
-			(xy 106.68 82.55) (xy 110.49 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bdc08ce-3399-4eab-8604-bc2cea3dadec")
 	)
 	(wire
 		(pts
@@ -2860,16 +2802,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 80.01) (xy 115.57 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e1a3f26-ec83-4a48-bf61-6679ce1a7ad2")
-	)
-	(wire
-		(pts
 			(xy 149.86 85.09) (xy 158.75 85.09)
 		)
 		(stroke
@@ -2877,26 +2809,6 @@
 			(type default)
 		)
 		(uuid "a6f9761d-0812-4848-b50e-8c130f4c1c48")
-	)
-	(wire
-		(pts
-			(xy 113.03 78.74) (xy 113.03 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a71ea920-5a16-4f79-a5ca-f63fa0c02c94")
-	)
-	(wire
-		(pts
-			(xy 76.2 134.62) (xy 76.2 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9a6a3e6-f6e8-403e-8a4f-c1fb010863bf")
 	)
 	(wire
 		(pts
@@ -3040,13 +2952,13 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 77.47) (xy 116.84 74.93)
+			(xy 66.04 139.7) (xy 76.2 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d55abc0d-ca39-45f9-b117-bfc1c6273741")
+		(uuid "d5cbf644-8ec9-40b8-b937-5c7ef6bedf8c")
 	)
 	(wire
 		(pts
@@ -3147,16 +3059,6 @@
 			(type default)
 		)
 		(uuid "f0a4fa20-efd7-4e51-8948-ff0f68c8c457")
-	)
-	(wire
-		(pts
-			(xy 76.2 132.08) (xy 76.2 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1b7d1d4-0ec7-4dc3-9e57-c3a8252929c7")
 	)
 	(wire
 		(pts
@@ -3669,6 +3571,84 @@
 			(project "midi-pad"
 				(path "/07e15140-a382-4841-a319-5a1035cf42ab"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 119.38 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1bc3e541-8422-4069-bbb1-c0cfc0ee191c")
+		(property "Reference" "#FLG01"
+			(at 117.475 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 127.762 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 119.38 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c79b657-60a0-46fb-b498-e03fc3c78f7e")
+		)
+		(instances
+			(project "midi-pad"
+				(path "/07e15140-a382-4841-a319-5a1035cf42ab"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -4601,6 +4581,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 110.49 82.55 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "751d8da5-23de-4d69-93ef-0453f44111db")
+		(property "Reference" "#FLG03"
+			(at 108.585 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 107.188 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 110.49 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b6ca278-dbb9-4076-b726-3dad5d2db529")
+		)
+		(instances
+			(project "midi-pad"
+				(path "/07e15140-a382-4841-a319-5a1035cf42ab"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:SK6812MINI-E")
 		(at 220.98 130.81 0)
 		(unit 1)
@@ -5218,6 +5276,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 115.57 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b27e1bb8-70cb-446d-a104-18dfe4b3a9f4")
+		(property "Reference" "#FLG02"
+			(at 113.665 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 112.776 79.248 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 115.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a016a4c-c367-4a5c-b825-17eaea48e0b1")
+		)
+		(instances
+			(project "midi-pad"
+				(path "/07e15140-a382-4841-a319-5a1035cf42ab"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 119.38 77.47 0)
 		(unit 1)
@@ -5368,84 +5504,6 @@
 			(project "midi-pad"
 				(path "/07e15140-a382-4841-a319-5a1035cf42ab"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 106.68 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d95b78b2-0005-410a-b7e4-9d645e443daf")
-		(property "Reference" "#FLG01"
-			(at 106.68 73.025 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 106.68 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 106.68 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e589dd47-3d4e-49e0-82bd-33be59a247d7")
-		)
-		(instances
-			(project "midi-pad"
-				(path "/07e15140-a382-4841-a319-5a1035cf42ab"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)

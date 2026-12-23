@@ -529,7 +529,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../../../../../standcad/",
+      "plot": "../../../../../standcad/midi/",
       "specctra_dsn": "",
       "step": "../../../../../standcad/midi-pad.step",
       "vrml": ""
@@ -666,7 +666,7 @@
         "uuid": "07e15140-a382-4841-a319-5a1035cf42ab"
       }
     ],
-    "used_designators": "#FLG1,U1,RV1-2,SW1-5,D1-3,#PWR1-11,J1",
+    "used_designators": "J1,#PWR1-11,D1-3,SW1-5,RV1-2,U1,#FLG1-3",
     "variants": []
   },
   "sheets": [

@@ -115,9 +115,10 @@ the firmwre is made with the help of the guide project.
 | **Waveshare ESP32-S3-Zero** | Main MCU, native USB-MIDI, and 7 capacitive touch pad inputs | 1 | $5.96 | $5.96 | Sharvi Electronics | [Sharvi](https://sharvielectronics.com/product/esp32-s3-mini-development-board-based-on-esp32-s3fh4r2-dual-core-processor-240mhz-running-frequency-2-4ghz-wi-fi-bluetooth-5-waveshare/) |
 | **EC11 Rotary Encoder (20mm Shaft, Push Switch)** | Parameter scrolling and push-button selection | 1 | $0.53 | $0.53 | FlyRobo | [FlyRobo](https://www.flyrobo.in/ec11-rotary-encoder-with-switch-digital-potentiometer-20mm) |
 | **Bourns PTA1543-2010CIB103 Slide Potentiometer (10k, 15mm)** | Dual analog faders for MIDI CC volume and modulation | 2 | $1.84 | $3.68 | DigiKey | [DigiKey](https://www.digikey.com/en/products/detail/bourns-inc/PTA1543-2010CIB103/3781161) |
-| **Custom Hexagonal PCB** | 2-layer `midi-pad` PCB with 7 capacitive hex touch pads | 1 | $27.33 | $27.33 | Zbotic | [Add Zbotic Link] |
+| **Custom Hexagonal PCB** | 2-layer `midi-pad` PCB with 7 capacitive hex touch pads | 1 | $27.33 | $27.33 | Zbotic | [https://zbotic.in/] |
+| **3D Printed Parts** | 1 | $18.00 | $18.00 | [printlegion.hackclub](https://printlegion.hackclub.com/)(https://hackclub.slack.com/archives/C083P4FJM46/p1798056208637219)|
 | **Tax & Shipping** | Whole order | — | — | $0.00 | — | — |
-| **Total** | | | | **$38.66** | | |
+| **Total** | | | | **$56.66** | | |
 
 ## Tools & Technologies
 

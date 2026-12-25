@@ -1,0 +1,9 @@
+Item,Qty,Supplier,Cost/item,Total Cost,link
+diodes,5,ktron,$0.10,$0.50,https://www.ktron.in/product/ws2812b-mini-smd-3535-4-pin/
+Mechanical Switch Red Silent Linear (MX),3,sharvi,$0.22,$0.66,https://sharvielectronics.com/product/mechanical-switch-red-silent-linear-red/
+Waveshare ESP32-S3-Zero,1,sharvi,$5.96,$5.96,https://sharvielectronics.com/product/esp32-s3-mini-development-board-based-on-esp32-s3fh4r2-dual-core-processor-240mhz-running-frequency-2-4ghz-wi-fi-bluetooth-5-waveshare/
+"EC11 Rotary Encoder (20mm Shaft, Push Switch)",1,flyrobo,$0.53,$0.53,https://www.flyrobo.in/ec11-rotary-encoder-with-switch-digital-potentiometer-20mm
+"Bourns PTA1543-2010CIB103 Slide Potentiometer (10k, 15mm)",2,digikey,$1.84,$3.68,https://www.digikey.com/en/products/detail/bourns-inc/PTA1543-2010CIB103/3781161
+pcb,1,zbotic,$27.33,$27.33,https://zbotic.in/pcb-manufacturing/
+case,1,printlegion,$18.00,$18.00,https://hackclub.slack.com/archives/C083P4FJM46/p1798056208637219
+Estimated total shipping,1,,,$0.00,
